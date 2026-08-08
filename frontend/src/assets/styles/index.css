@@ -1,0 +1,123 @@
+main {
+  min-height: 80vh;
+}
+
+.rating span {
+  margin: 0.1rem;
+}
+
+.rating svg {
+  color: #f8e825;
+}
+
+.rating-text {
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding-left: 0.5rem;
+}
+
+.product-title {
+  height: 2.5em; 
+  overflow: hidden;
+  text-overflow: ellipsis; 
+  white-space: nowrap; 
+}
+
+table td,
+table th {
+  text-align: center;
+}
+
+.review {
+  margin-top: 30px;
+}
+
+.review h2 {
+  font-size: 24px;
+  background: #f4f4f4;
+  padding: 10px;
+  border: 1px solid #ddd;
+  color: #222;
+}
+
+.review button {
+  margin-top: 10px;
+}
+
+.carousel-caption {
+  position: absolute;
+  width: 100%;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+/* ================= DARK THEME ================= */
+
+.dark-theme {
+  background-color: #121212;
+  color: #ffffff;
+  min-height: 100vh;
+}
+
+.dark-theme main {
+  background-color: #121212;
+}
+
+.dark-theme .card {
+  background-color: #1f1f1f;
+  color: white;
+  border-color: #333;
+}
+
+.dark-theme .list-group-item {
+  background-color: #1f1f1f;
+  color: white;
+  border-color: #333;
+}
+
+.dark-theme .navbar {
+  background-color: #1a1a1a !important;
+}
+
+.dark-theme .dropdown-menu {
+  background-color: #1f1f1f;
+}
+
+.dark-theme .dropdown-item {
+  color: white;
+}
+
+.dark-theme .dropdown-item:hover {
+  background-color: #333;
+}
+
+.dark-theme .form-control,
+.dark-theme .form-select {
+  background-color: #2b2b2b;
+  color: white;
+  border-color: #555;
+}
+
+.dark-theme .form-control::placeholder {
+  color: #bbb;
+}
+
+.dark-theme .btn-outline-light {
+  color: white;
+}
+
+.dark-theme table,
+.dark-theme th,
+.dark-theme td {
+  color: white;
+}
+
+.dark-theme a {
+  color: #4ea8ff;
+}
+
+.dark-theme footer {
+  background: #1a1a1a;
+  color: white;
+}
